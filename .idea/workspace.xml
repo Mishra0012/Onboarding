@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a49315a-98a2-41c5-9c9e-cc550aaedba7" name="Changes" comment="first time push maven project into github for exam1." />
+    <list default="true" id="3a49315a-98a2-41c5-9c9e-cc550aaedba7" name="Changes" comment="first time push maven project into github for exam1.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,6 +16,13 @@
   <component name="ChangesViewManager">
     <option name="groupingKeys">
       <option value="directory" />
+    </option>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
     </option>
   </component>
   <component name="Git.Settings">
@@ -42,19 +52,55 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
+    &quot;Application.ReadFromEmployee.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/shara&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/shara/intillejeWorkspace/ExamModule/src/main/resources&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\shara\intillejeWorkspace\ExamModule\src\main\resources" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="ReadFromEmployee" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.ReadFromEmployee" />
+      <module name="ExamModule" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ReadFromEmployee" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="jdk-21.0.2-openjdk-21.0.2-4caba194b151-4f524021" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -70,7 +116,36 @@
       <workItem from="1710117315565" duration="380000" />
       <workItem from="1710118002130" duration="813000" />
       <workItem from="1710118825398" duration="69000" />
-      <workItem from="1710118978405" duration="343000" />
+      <workItem from="1710118978405" duration="1063000" />
+      <workItem from="1710120071093" duration="113000" />
+      <workItem from="1710120258679" duration="87000" />
+      <workItem from="1710120448165" duration="605000" />
+      <workItem from="1710199530358" duration="43000" />
+      <workItem from="1710285771094" duration="40000" />
+      <workItem from="1710717694417" duration="123000" />
+      <workItem from="1710717964398" duration="905000" />
+      <workItem from="1710718960381" duration="48000" />
+      <workItem from="1710719019848" duration="70000" />
+      <workItem from="1710719099151" duration="9000" />
+      <workItem from="1710719127335" duration="133000" />
+      <workItem from="1710719286111" duration="73000" />
+      <workItem from="1710719375087" duration="37000" />
+      <workItem from="1710719431031" duration="280000" />
+      <workItem from="1710719762674" duration="93000" />
+      <workItem from="1710719878403" duration="115000" />
+      <workItem from="1710720022189" duration="21000" />
+      <workItem from="1710720068530" duration="314000" />
+      <workItem from="1710720504212" duration="88000" />
+      <workItem from="1710720688614" duration="48000" />
+      <workItem from="1710720757126" duration="78000" />
+      <workItem from="1710720888942" duration="91000" />
+      <workItem from="1710721007405" duration="119000" />
+      <workItem from="1710721214769" duration="229000" />
+      <workItem from="1710721457313" duration="87000" />
+      <workItem from="1710722010278" duration="11000" />
+      <workItem from="1710722190155" duration="466000" />
+      <workItem from="1710722722525" duration="116000" />
+      <workItem from="1710722988511" duration="86000" />
     </task>
     <task id="LOCAL-00001" summary="first time push maven project into github.">
       <option name="closed" value="true" />
@@ -128,7 +203,15 @@
       <option name="project" value="LOCAL" />
       <updated>1710119016112</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="first time push maven project into github for exam1.">
+      <option name="closed" value="true" />
+      <created>1710119502400</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1710119502400</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
